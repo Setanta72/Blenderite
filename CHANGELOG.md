@@ -5,6 +5,49 @@ All notable changes to Blenderite will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-04-06
+
+### Added
+- **HDRI Environment Lighting** with N-panel controls:
+  - Load .hdr/.exr files via file browser
+  - Rotate HDRI with fine (5 degree) and coarse (15 degree) steps
+  - Adjustable strength slider with real-time feedback
+  - Toggle HDRI background visibility (keeps lighting/reflections)
+  - Remove HDRI to revert to plain background
+- **Asset Library System** for persistent, browsable material and prop libraries:
+  - Asset library generator script (`build_asset_library.py`) creates `blenderite_assets.blend`
+  - 100+ materials organised into catalogs (Plastics, Metals, Rubber, Wood, Fabric, etc.)
+  - 12 basic 3D props (USB-C port, buttons, switches, knobs, screws, phone, pen, coffee cup, desk, reference hand)
+  - One-click library registration in Blender preferences
+  - Support for custom user libraries
+- **PBR Texture Importer**: auto-detects map types from filename suffixes and builds complete Principled BSDF node trees
+- **3D Prop Importer**: imports FBX, OBJ, GLTF, STL files and marks them as assets
+- **Expanded material range** (v1 materials plus):
+  - Scratched plastics (black, white, grey)
+  - EDM/spark eroded textures (Fine/Medium/Coarse VDI grades)
+  - Soft-touch coatings (black, grey, navy)
+  - Extended anodized colours (8 colours)
+  - Carbon fibre (glossy and matte)
+  - Leather (black, brown, tan)
+  - Cork, felt, mesh fabric
+  - Terrazzo, black marble
+  - Extended LED emissives (8 colours including cyan, purple, warm white)
+  - Extended tinted transparent plastics
+  - Rose gold, bronze, titanium, nickel metals
+  - Gorilla Glass, tinted glass
+
+### Fixed
+- Diamond knurl grip: replaced invalid `ShaderNodeMix.blend_type` with `ShaderNodeMath` MULTIPLY (Blender 4.x compatibility)
+- Sheen Tint: now tries colour tuple first for Blender 4.x, falls back to float for 3.x
+- `blend_method`/`shadow_method`: wrapped in `hasattr` checks (removed in Blender 4.0 EEVEE Next)
+- Material preview generation: now uses timer-based batch system for reliable thumbnail creation
+
+### Changed
+- Minimum Blender version raised to 4.0
+- Version bumped to 2.0.0
+
+---
+
 ## [1.0.0] - 2026-02-01
 
 ### Added

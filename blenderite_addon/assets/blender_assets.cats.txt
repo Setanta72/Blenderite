@@ -1,0 +1,32 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Blenderite Asset Library - Product Visualisation Materials & Props
+
+VERSION 1
+
+406f3273-2a20-4185-b370-e12fcc6a3407:Plastics/Solid:Solid
+f0249d38-0469-463f-a98e-574b54de0e34:Plastics/Scratched:Scratched
+c8eee6e3-5352-4a23-9d33-4c69dc7ac423:Plastics/EDM Textured:EDM Textured
+6b7fc9dd-834e-4088-b10d-75bf6cf1d288:Plastics/Soft Touch:Soft Touch
+891cb229-ec46-444c-bf86-33b3e4949794:Plastics/Transparent:Transparent
+858d75a5-0993-4707-8c2a-54b3dede46d1:Metals/Aluminum:Aluminum
+cd8cde76-5007-4426-96e2-2f62d2f263c6:Metals/Steel:Steel
+03637eeb-9eed-4932-82c3-3557f28dc024:Metals/Anodized:Anodized
+6658defb-c2b9-4ec4-a873-273ba0587f9d:Metals/Precious:Precious
+986c0013-6dcf-473e-a391-85ab0f13f785:Metals/Brushed:Brushed
+a80c9876-7ed6-44ae-b229-fd1f3dc3f4e2:Rubber and Elastomers:Rubber and Elastomers
+e75d2760-23f4-492a-b83d-16f1b9e9a690:Wood:Wood
+03eb1871-d605-48be-9b2f-af30a6b04f19:Fabric:Fabric
+cd103ecb-516d-4c7e-8cdf-80dea245fe60:Ceramics and Glass:Ceramics and Glass
+cb820e15-8872-455e-8853-754fff0d8172:Concrete and Stone:Concrete and Stone
+fc4b2b50-097e-4da9-9c9f-aee8c505d5ce:Emissive:Emissive
+0cf8ba1f-8eed-40ef-8ab2-fb9598f44db5:Grips and Textures:Grips and Textures
+753e1a4b-d17b-486c-8e51-5e8027b27a61:PBR Photo Materials:PBR Photo Materials
+619ef651-a2ee-4f7a-8910-556dc7083b2c:Props/Fasteners:Fasteners
+0dd7d3b9-0a55-4f6c-81b0-59c48b496818:Props/Controls:Controls
+331ef0a4-ee53-4a70-b32c-89ee74b74a56:Props/Electronics:Electronics
+3092a6b9-58a4-4736-8cf3-da1979e5edac:Props/Context Objects:Context Objects
+c88d8a61-5f27-48ab-978c-c1263dd64b88:Props/Human Reference:Human Reference
+06c6bc95-8682-4e90-8142-538b791165d7:HDRI:HDRI
